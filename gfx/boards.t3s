@@ -1,0 +1,13 @@
+--atlas -f rgba8888 -z auto --border transparent
+boards/000-SOIL_0.png
+boards/001-SOIL_1.png
+boards/002-SOIL_2.png
+boards/003-SOIL_L_0.png
+boards/004-SOIL_L_1.png
+boards/005-SOIL_L_2.png
+boards/006-SOIL_M_0.png
+boards/007-SOIL_M_1.png
+boards/008-SOIL_M_2.png
+boards/009-TRAY_0.png
+boards/010-TRAY_1.png
+boards/011-TRAY_2.png

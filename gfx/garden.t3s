@@ -1,0 +1,15 @@
+--atlas -f rgba8888 -z auto --border transparent
+garden/000-STONE_A.png
+garden/001-STONE_B.png
+garden/002-DAISIES.png
+garden/003-MUSHROOMS.png
+garden/004-TULIPS.png
+garden/005-POND.png
+garden/006-BUSH.png
+garden/007-CAN.png
+garden/008-SUNFLOWERS.png
+garden/009-HOUSE.png
+garden/010-FLY_A0.png
+garden/011-FLY_A1.png
+garden/012-FLY_B0.png
+garden/013-FLY_B1.png

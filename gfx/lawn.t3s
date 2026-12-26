@@ -1,0 +1,4 @@
+--atlas -f rgba8888 -z auto --border transparent
+lawn/000-LAWN_0.png
+lawn/001-LAWN_1.png
+lawn/002-LAWN_2.png

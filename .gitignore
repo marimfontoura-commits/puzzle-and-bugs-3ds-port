@@ -1,0 +1,5 @@
+build/
+romfs/gfx/
+romfs/fonts/
+*.3dsx
+*.cia
